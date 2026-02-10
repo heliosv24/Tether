@@ -3,8 +3,12 @@ node_modules/
 .env.local
 CLAUDE.local.md
 .claude/settings.local.json
+.mcp.json
 .memory/
+data/*.db
+data/*.db-*
 data/reviews/
 dist/
 *.log
 .DS_Store
+HANDOVER-*.md
